@@ -11,6 +11,9 @@ import { ArrowLeft, Clock, Calendar } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/ui/avatar";
 import { Separator } from "@/ui/separator";
 
+// Force dynamic rendering
+export const dynamic = 'force-dynamic';
+
 const articleService = new ArticleService();
 
 type Props = {

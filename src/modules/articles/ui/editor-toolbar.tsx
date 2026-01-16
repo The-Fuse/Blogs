@@ -11,7 +11,7 @@ interface ToolbarProps {
 
 export function EditorToolbar({ onInsert, disabled }: ToolbarProps) {
     return (
-        <div className="flex flex-wrap items-center gap-1 border-b p-2 bg-muted/20">
+        <div className="flex flex-wrap items-center gap-1 py-2">
             <Button type="button" variant="ghost" size="sm" onClick={() => onInsert("**", "**")} disabled={disabled}>
                 <Bold className="h-4 w-4" />
             </Button>

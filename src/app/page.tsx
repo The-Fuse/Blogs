@@ -6,6 +6,9 @@ import { FeaturedArticle } from "@/components/featured-article";
 import { ArticleGrid } from "@/components/article-grid";
 import { Newsletter } from "@/components/newsletter";
 
+// Force dynamic rendering
+export const dynamic = 'force-dynamic';
+
 const articleService = new ArticleService();
 
 export default async function Home() {

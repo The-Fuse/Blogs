@@ -1,0 +1,19 @@
+{
+  "name": "A. Studio - Minimalistic Blog",
+  "short_name": "A. Studio",
+  "description": "A minimalistic blogging platform with clean UI/UX",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
